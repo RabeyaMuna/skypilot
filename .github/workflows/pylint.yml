@@ -3,7 +3,7 @@ name: Pylint
 on: push
 jobs:
   pylint:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       pypi_wayback:
         image: ghcr.io/waleko/pypi-wayback
