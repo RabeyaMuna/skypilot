@@ -3,7 +3,7 @@ name: format
 on: push
 jobs:
   format:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       pypi_wayback:
         image: ghcr.io/waleko/pypi-wayback
